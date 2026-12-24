@@ -1,0 +1,17 @@
+{
+  "name": "onethingai-opencode",
+  "version": "0.9.16",
+  "description": "OneThingAI 多媒体生成（图片、视频）— OpenCode 安装程序：npx -y github:eric-tylan/onethingai-opencode",
+  "homepage": "https://github.com/eric-tylan/onethingai-opencode",
+  "bin": {
+    "onethingai-opencode": "bin/install.cjs"
+  },
+  "files": [
+    "bin/",
+    "onethingai-media/",
+    "VERSION"
+  ],
+  "engines": {
+    "node": ">=20"
+  }
+}
